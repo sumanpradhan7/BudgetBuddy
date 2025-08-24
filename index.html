@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">💰 Expense Tracker</h1>
+
+    <!-- Balance Overview -->
+    <div class="balance-card">
+      <h2>Total Balance</h2>
+      <p id="balance" class="balance">₹0</p>
+      <div class="summary">
+        <div class="card credit">
+          <h3>Total Credit</h3>
+          <p id="total-credit">₹0</p>
+        </div>
+        <div class="card debit">
+          <h3>Total Debit</h3>
+          <p id="total-debit">₹0</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Transaction Input -->
+    <div class="input-section">
+      <input type="text" id="desc" placeholder="Enter description...">
+      <input type="number" id="amount" placeholder="Enter amount...">
+      <div class="btn-group">
+        <button id="creditBtn" class="btn credit">➕ Credit</button>
+        <button id="debitBtn" class="btn debit">➖ Debit</button>
+      </div>
+    </div>
+
+    <!-- Transaction History -->
+    <h2 class="history-title">📜 Transaction History</h2>
+    <ul id="list" class="list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
